@@ -56,9 +56,10 @@ Environment / Platform: (e.g. Cloud, On-prem, Container, Hypervisor)
 
 Version: (e.g. 1.4.2)
 
----
+
 ADDITIONAL CONTEXT:
 Any additional information such as logs, screenshots, or references.
+
 ---
 
 ## 2. Validation
